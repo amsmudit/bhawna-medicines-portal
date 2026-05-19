@@ -1,0 +1,92 @@
+.bgGrid {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 4px;
+  padding: 4px;
+  filter: blur(7px) brightness(0.32) saturate(0.8);
+  transform: scale(1.08);
+  z-index: 0;
+}
+
+.card {
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Pill */
+.pill {
+  width: 30px;
+  height: 58px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.pillTop {
+  flex: 1;
+}
+
+.pillBot {
+  flex: 1;
+}
+
+/* Blister pack */
+.blister {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  opacity: 0.6;
+}
+
+.blisterPill {
+  width: 15px;
+  height: 24px;
+  border-radius: 8px;
+}
+
+/* Bottle */
+.bottle {
+  width: 34px;
+  height: 56px;
+  border-radius: 4px 4px 8px 8px;
+  position: relative;
+}
+
+.bottle::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 14px;
+  height: 11px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 3px 3px 0 0;
+}
+
+/* Syringe */
+.syringe {
+  width: 70px;
+  height: 16px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+  position: relative;
+}
+
+.syringe::after {
+  content: '';
+  position: absolute;
+  right: -14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 14px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.15);
+}
